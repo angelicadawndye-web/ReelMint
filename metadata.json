@@ -1,0 +1,6 @@
+{
+  "name": "ReelMint Studio",
+  "description": "AI-powered viral short drama studio, 9:16 vertical reel player, episode paywall monetization, and Stripe creator cash-outs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
